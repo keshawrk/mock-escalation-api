@@ -1,0 +1,9 @@
+{
+  "name": "mock-escalation-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency mock REST service for Salesforce Case escalation callouts",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
